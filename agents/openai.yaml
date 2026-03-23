@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audio Viral Decompose"
+  short_description: "Audio-first viral content deconstruction skill"
+  default_prompt: "Use $audio-viral-decompose to拆解这个音频/视频，按证据输出重点、结构段和可人工接管的中间结果。"
